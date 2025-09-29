@@ -22,7 +22,7 @@ services:
       abstract: This is a minimal MapProxy example.
 
 layers:
-  - name: osm
+  - name: osmxx
     title: Omniscale OSM WMS - osm.omniscale.net
     sources: [osm_cache]
 
